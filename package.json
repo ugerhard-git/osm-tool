@@ -20,10 +20,10 @@
     "@fontsource/overpass": "5.3.0",
     "@openstreetmap/id-tagging-schema": "7.3.0",
     "@rapideditor/country-coder": "5.6.1",
-    "eslint": "10.12.0",
+    "eslint": "10.13.0",
     "globals": "17.13.0",
     "leaflet": "1.9.4",
-    "playwright": "1.64.0",
+    "playwright": "1.64.1",
     "prettier": "3.9.10"
   }
 }
